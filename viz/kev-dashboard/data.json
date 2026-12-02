@@ -1,24 +1,20 @@
 {
   "meta": {
     "title": "CISA Catalog of Known Exploited Vulnerabilities",
-    "catalogVersion": "2026.11.27",
-    "dateReleased": "2026-11-27T18:03:12.5733Z",
-    "generatedAt": "2026-11-30T19:11:36Z",
+    "catalogVersion": "2026.11.30",
+    "dateReleased": "2026-11-30T19:44:39.2733Z",
+    "generatedAt": "2026-12-02T02:26:43Z",
     "source": "CISA KEV",
     "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
   "stats": {
-    "total": 1808,
-    "addedThisMonth": 42,
-    "addedLast30Days": 42,
+    "total": 1810,
+    "addedThisMonth": 0,
+    "addedLast30Days": 44,
     "ransomwareLinked": 362,
-    "forensicTriageYes": 123
+    "forensicTriageYes": 124
   },
   "addedByMonth": [
-    {
-      "month": "2025-06",
-      "count": 20
-    },
     {
       "month": "2025-07",
       "count": 20
@@ -85,7 +81,11 @@
     },
     {
       "month": "2026-11",
-      "count": 42
+      "count": 44
+    },
+    {
+      "month": "2026-12",
+      "count": 0
     }
   ],
   "topVendors": [
@@ -139,6 +139,26 @@
     }
   ],
   "recent": [
+    {
+      "cveID": "CVE-2026-125160",
+      "vendorProject": "TYPO3",
+      "product": "TYPO3 CMS",
+      "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
+      "dateAdded": "2026-11-30",
+      "dueDate": "2026-12-14",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths…"
+    },
+    {
+      "cveID": "CVE-2026-61500",
+      "vendorProject": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "dateAdded": "2026-11-30",
+      "dueDate": "2026-12-03",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the s…"
+    },
     {
       "cveID": "CVE-2026-120705",
       "vendorProject": "OSGeo",
@@ -518,26 +538,6 @@
       "dueDate": "2026-11-12",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution."
-    },
-    {
-      "cveID": "CVE-2026-123218",
-      "vendorProject": "IBM",
-      "product": "Aspera Faspex",
-      "vulnerabilityName": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-11-09",
-      "dueDate": "2026-11-12",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege es…"
-    },
-    {
-      "cveID": "CVE-2026-19868",
-      "vendorProject": "SonicWall",
-      "product": "SonicOS SSLVPN",
-      "vulnerabilityName": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-      "dateAdded": "2026-11-06",
-      "dueDate": "2026-11-20",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass…"
     }
   ]
 }
