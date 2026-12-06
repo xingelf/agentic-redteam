@@ -3,7 +3,7 @@
     "title": "CISA Catalog of Known Exploited Vulnerabilities",
     "catalogVersion": "2026.12.04",
     "dateReleased": "2026-12-04T18:49:17.5459Z",
-    "generatedAt": "2026-12-05T15:36:59Z",
+    "generatedAt": "2026-12-06T15:38:50Z",
     "source": "CISA KEV",
     "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
