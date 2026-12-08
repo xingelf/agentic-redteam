@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "CISA Catalog of Known Exploited Vulnerabilities",
-    "catalogVersion": "2026.12.04",
-    "dateReleased": "2026-12-04T18:49:17.5459Z",
-    "generatedAt": "2026-12-06T15:38:50Z",
+    "catalogVersion": "2026.12.08",
+    "dateReleased": "2026-12-08T17:37:16.9325Z",
+    "generatedAt": "2026-12-08T18:23:51Z",
     "source": "CISA KEV",
     "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
   "stats": {
-    "total": 1814,
-    "addedThisMonth": 4,
+    "total": 1815,
+    "addedThisMonth": 5,
     "addedLast30Days": 46,
-    "ransomwareLinked": 362,
-    "forensicTriageYes": 127
+    "ransomwareLinked": 363,
+    "forensicTriageYes": 128
   },
   "addedByMonth": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "month": "2026-12",
-      "count": 4
+      "count": 5
     }
   ],
   "topVendors": [
     {
       "vendor": "Microsoft",
-      "count": 392
+      "count": 393
     },
     {
       "vendor": "Cisco",
@@ -139,6 +139,16 @@
     }
   ],
   "recent": [
+    {
+      "cveID": "CVE-2026-145693",
+      "vendorProject": "Microsoft",
+      "product": "Exchange Server",
+      "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "dateAdded": "2026-12-07",
+      "dueDate": "2026-12-10",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specia…"
+    },
     {
       "cveID": "CVE-2026-139934",
       "vendorProject": "Microsoft",
@@ -528,16 +538,6 @@
       "dueDate": "2026-11-13",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (W…"
-    },
-    {
-      "cveID": "CVE-2026-116606",
-      "vendorProject": "Barracuda Networks",
-      "product": "Barracuda Email Security Gateway (ESG)",
-      "vulnerabilityName": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-13",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a…"
     }
   ]
 }
