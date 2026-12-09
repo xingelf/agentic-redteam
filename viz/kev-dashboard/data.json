@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "CISA Catalog of Known Exploited Vulnerabilities",
-    "catalogVersion": "2026.12.08",
-    "dateReleased": "2026-12-08T17:37:16.9325Z",
-    "generatedAt": "2026-12-08T18:23:51Z",
+    "catalogVersion": "2026.12.09",
+    "dateReleased": "2026-12-09T20:16:27.4496Z",
+    "generatedAt": "2026-12-09T20:56:54Z",
     "source": "CISA KEV",
     "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
   "stats": {
-    "total": 1815,
-    "addedThisMonth": 5,
-    "addedLast30Days": 46,
+    "total": 1821,
+    "addedThisMonth": 11,
+    "addedLast30Days": 52,
     "ransomwareLinked": 363,
-    "forensicTriageYes": 128
+    "forensicTriageYes": 132
   },
   "addedByMonth": [
     {
@@ -85,17 +85,17 @@
     },
     {
       "month": "2026-12",
-      "count": 5
+      "count": 11
     }
   ],
   "topVendors": [
     {
       "vendor": "Microsoft",
-      "count": 393
+      "count": 394
     },
     {
       "vendor": "Cisco",
-      "count": 104
+      "count": 105
     },
     {
       "vendor": "Apple",
@@ -123,7 +123,7 @@
     },
     {
       "vendor": "Linux",
-      "count": 32
+      "count": 33
     },
     {
       "vendor": "Fortinet",
@@ -139,6 +139,66 @@
     }
   ],
   "recent": [
+    {
+      "cveID": "CVE-2026-23871",
+      "vendorProject": "Meta Platforms",
+      "product": "WhatsApp",
+      "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an…"
+    },
+    {
+      "cveID": "CVE-2026-52910",
+      "vendorProject": "Linux",
+      "product": "Kernel",
+      "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. Th…"
+    },
+    {
+      "cveID": "CVE-2026-142748",
+      "vendorProject": "Microsoft",
+      "product": ".NET Framework",
+      "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a…"
+    },
+    {
+      "cveID": "CVE-2026-145717",
+      "vendorProject": "F5",
+      "product": "BIG-IP APM",
+      "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop In…"
+    },
+    {
+      "cveID": "CVE-2026-144435",
+      "vendorProject": "F5",
+      "product": "AI Guardrails and Red Team",
+      "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enab…"
+    },
+    {
+      "cveID": "CVE-2026-131530",
+      "vendorProject": "Cisco",
+      "product": "Secure Email Gateway",
+      "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-…"
+    },
     {
       "cveID": "CVE-2026-145693",
       "vendorProject": "Microsoft",
@@ -478,66 +538,6 @@
       "dueDate": "2026-12-01",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate t…"
-    },
-    {
-      "cveID": "CVE-2026-114713",
-      "vendorProject": "UnrealIRCd",
-      "product": "UnrealIRCd",
-      "vulnerabilityName": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-      "dateAdded": "2026-11-13",
-      "dueDate": "2026-11-16",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server c…"
-    },
-    {
-      "cveID": "CVE-2026-123039",
-      "vendorProject": "Check Point",
-      "product": "Multiple Products",
-      "vulnerabilityName": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "dateAdded": "2026-11-13",
-      "dueDate": "2026-11-16",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for…"
-    },
-    {
-      "cveID": "CVE-2026-124194",
-      "vendorProject": "Microsoft",
-      "product": "Office",
-      "vulnerabilityName": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-24",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network."
-    },
-    {
-      "cveID": "CVE-2026-111793",
-      "vendorProject": "Openwave Messaging Limited",
-      "product": "Webtop Media Transcoder",
-      "vulnerabilityName": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-24",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert…"
-    },
-    {
-      "cveID": "CVE-2026-20320",
-      "vendorProject": "Cisco",
-      "product": "BroadWorks",
-      "vulnerabilityName": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-24",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuratio…"
-    },
-    {
-      "cveID": "CVE-2026-111560",
-      "vendorProject": "Barracuda Networks",
-      "product": "Multiple Products",
-      "vulnerabilityName": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-13",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (W…"
     }
   ]
 }
