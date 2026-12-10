@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "CISA Catalog of Known Exploited Vulnerabilities",
-    "catalogVersion": "2026.12.09",
-    "dateReleased": "2026-12-09T20:16:27.4496Z",
-    "generatedAt": "2026-12-09T20:56:54Z",
+    "catalogVersion": "2026.12.10",
+    "dateReleased": "2026-12-10T20:48:33.5411Z",
+    "generatedAt": "2026-12-10T22:41:34Z",
     "source": "CISA KEV",
     "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
   "stats": {
-    "total": 1821,
-    "addedThisMonth": 11,
+    "total": 1825,
+    "addedThisMonth": 15,
     "addedLast30Days": 52,
-    "ransomwareLinked": 363,
-    "forensicTriageYes": 132
+    "ransomwareLinked": 364,
+    "forensicTriageYes": 135
   },
   "addedByMonth": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "month": "2026-12",
-      "count": 11
+      "count": 15
     }
   ],
   "topVendors": [
     {
       "vendor": "Microsoft",
-      "count": 394
+      "count": 395
     },
     {
       "vendor": "Cisco",
@@ -122,12 +122,12 @@
       "count": 38
     },
     {
-      "vendor": "Linux",
+      "vendor": "Fortinet",
       "count": 33
     },
     {
-      "vendor": "Fortinet",
-      "count": 32
+      "vendor": "Linux",
+      "count": 33
     },
     {
       "vendor": "Citrix",
@@ -139,6 +139,46 @@
     }
   ],
   "recent": [
+    {
+      "cveID": "CVE-2026-136858",
+      "vendorProject": "JetBrains",
+      "product": "TeamCity",
+      "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker…"
+    },
+    {
+      "cveID": "CVE-2026-147577",
+      "vendorProject": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected…"
+    },
+    {
+      "cveID": "CVE-2026-0342",
+      "vendorProject": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-24",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denia…"
+    },
+    {
+      "cveID": "CVE-2026-105519",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over…"
+    },
     {
       "cveID": "CVE-2026-23871",
       "vendorProject": "Meta Platforms",
@@ -166,7 +206,7 @@
       "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
       "dateAdded": "2026-12-09",
       "dueDate": "2026-12-12",
-      "knownRansomwareCampaignUse": "Unknown",
+      "knownRansomwareCampaignUse": "Known",
       "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a…"
     },
     {
@@ -498,46 +538,6 @@
       "dueDate": "2026-11-21",
       "knownRansomwareCampaignUse": "Known",
       "shortDescription": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to exe…"
-    },
-    {
-      "cveID": "CVE-2026-40217",
-      "vendorProject": "BerriAI",
-      "product": "LiteLLM",
-      "vulnerabilityName": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-      "dateAdded": "2026-11-18",
-      "dueDate": "2026-12-02",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_c…"
-    },
-    {
-      "cveID": "CVE-2026-90817",
-      "vendorProject": "Vanderbilt University",
-      "product": "Research Electronic Data Capture (REDCap)",
-      "vulnerabilityName": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-      "dateAdded": "2026-11-18",
-      "dueDate": "2026-11-21",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on t…"
-    },
-    {
-      "cveID": "CVE-2026-90436",
-      "vendorProject": "Apache",
-      "product": "Axis",
-      "vulnerabilityName": "Apache Axis Unsafe Reflection Vulnerability",
-      "dateAdded": "2026-11-18",
-      "dueDate": "2026-11-21",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes A…"
-    },
-    {
-      "cveID": "CVE-2026-115731",
-      "vendorProject": "Perforce",
-      "product": "Puppet Enterprise",
-      "vulnerabilityName": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-11-17",
-      "dueDate": "2026-12-01",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate t…"
     }
   ]
 }
