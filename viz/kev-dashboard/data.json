@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "CISA Catalog of Known Exploited Vulnerabilities",
-    "catalogVersion": "2026.12.10",
-    "dateReleased": "2026-12-10T20:48:33.5411Z",
-    "generatedAt": "2026-12-10T22:41:34Z",
+    "catalogVersion": "2026.12.11",
+    "dateReleased": "2026-12-11T20:18:40.5654Z",
+    "generatedAt": "2026-12-11T23:28:49Z",
     "source": "CISA KEV",
     "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
   "stats": {
-    "total": 1825,
-    "addedThisMonth": 15,
-    "addedLast30Days": 52,
+    "total": 1826,
+    "addedThisMonth": 16,
+    "addedLast30Days": 47,
     "ransomwareLinked": 364,
-    "forensicTriageYes": 135
+    "forensicTriageYes": 136
   },
   "addedByMonth": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "month": "2026-12",
-      "count": 15
+      "count": 16
     }
   ],
   "topVendors": [
@@ -139,6 +139,16 @@
     }
   ],
   "recent": [
+    {
+      "cveID": "CVE-2026-140097",
+      "vendorProject": "Vite",
+      "product": "Vite",
+      "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-11",
+      "dueDate": "2026-12-14",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful…"
+    },
     {
       "cveID": "CVE-2026-136858",
       "vendorProject": "JetBrains",
@@ -528,16 +538,6 @@
       "dueDate": "2026-11-23",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute…"
-    },
-    {
-      "cveID": "CVE-2024-10441",
-      "vendorProject": "Synology",
-      "product": "DiskStation Manager (DSM)",
-      "vulnerabilityName": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-11-18",
-      "dueDate": "2026-11-21",
-      "knownRansomwareCampaignUse": "Known",
-      "shortDescription": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to exe…"
     }
   ]
 }
